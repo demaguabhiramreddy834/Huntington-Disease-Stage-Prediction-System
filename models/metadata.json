@@ -1,0 +1,57 @@
+{
+  "feature_columns": [
+    "Age",
+    "Sex",
+    "Family_History",
+    "HTT_CAG_Repeat_Length",
+    "Motor_Symptoms",
+    "Cognitive_Decline",
+    "Chorea_Score",
+    "Brain_Volume_Loss",
+    "Functional_Capacity",
+    "Gene_Mutation_Type",
+    "HTT_Gene_Expression_Level",
+    "Protein_Aggregation_Level",
+    "Gene/Factor",
+    "Chromosome_Location",
+    "Function",
+    "Effect",
+    "Category"
+  ],
+  "numeric_columns": [
+    "Age",
+    "HTT_CAG_Repeat_Length",
+    "Chorea_Score",
+    "Brain_Volume_Loss",
+    "Functional_Capacity",
+    "HTT_Gene_Expression_Level",
+    "Protein_Aggregation_Level"
+  ],
+  "categorical_columns": [
+    "Sex",
+    "Family_History",
+    "Motor_Symptoms",
+    "Cognitive_Decline",
+    "Gene_Mutation_Type",
+    "Gene/Factor",
+    "Chromosome_Location",
+    "Function",
+    "Effect",
+    "Category"
+  ],
+  "classes": [
+    "Early",
+    "Late",
+    "Middle",
+    "Pre-Symptomatic"
+  ],
+  "test_accuracy": 0.25442933662958384,
+  "training_rows": 38828,
+  "test_rows": 9708,
+  "ann_iterations": 20,
+  "hidden_layer_sizes": [
+    128,
+    64,
+    32
+  ]
+}
